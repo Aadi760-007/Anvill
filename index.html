@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Anvill Advisory | Growth. Business. Wealth. People.</title>
+
+  <meta
+    name="description"
+    content="Anvill Advisory is a senior-led advisory firm across growth, business, private wealth and people."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --black: #111315;
+      --slate: #262b2e;
+      --ivory: #f5f2eb;
+      --cream: #fbfaf7;
+      --stone: #d8d3c9;
+      --bronze: #a78b5d;
+      --white: #ffffff;
+      --grey: #686c68;
+      --line: rgba(17, 19, 21, 0.13);
+      --dark-line: rgba(255,255,255,.14);
+
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Inter", Arial, sans-serif;
+
+      --max: 1220px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--ivory);
+      color: var(--black);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    section {
+      scroll-margin-top: 90px;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max));
+      margin: 0 auto;
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      font-size: clamp(3.6rem, 7vw, 6.5rem);
+    }
+
+    h2 {
+      font-size: clamp(2.7rem, 5vw, 4.7rem);
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .eyebrow {
+      color: var(--bronze);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    /* NAV */
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(17, 19, 21, 0.94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    .nav-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+
+    .brand {
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .brand-main {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      letter-spacing: 0.15em;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      border-left: 1px solid rgba(255,255,255,.25);
+      padding-left: 13px;
+      font-size: 0.63rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #b9bab7;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      color: #d6d6d2;
+      font-size: 0.83rem;
+    }
+
+    .nav-links a {
+      transition: color .2s ease;
+    }
+
+    .nav-links a:hover {
+      color: white;
+    }
+
+    .nav-button,
+    .button {
+      min-height: 48px;
+      padding: 0 22px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid transparent;
+      font-size: 0.83rem;
+      font-weight: 500;
+      transition: .25s ease;
+    }
+
+    .nav-button {
+      color: white;
+      border-color: rgba(255,255,255,.28);
+    }
+
+    .nav-button:hover {
+      border-color: var(--bronze);
+      color: #e8d8bd;
+    }
+
+    .menu-button {
+      display: none;
+      width: 45px;
+      height: 45px;
+      background: transparent;
+      color: white;
+      border: 1px solid rgba(255,255,255,.2);
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      background: var(--black);
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 17px 20px;
+      color: white;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    /* HERO */
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      color: white;
+
+      background:
+        radial-gradient(
+          circle at 83% 18%,
+          rgba(167,139,93,.18),
+          transparent 28%
+        ),
+        linear-gradient(
+          135deg,
+          #111315 0%,
+          #1a1e20 55%,
+          #0d0f10 100%
+        );
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .1;
+      pointer-events: none;
+
+      background-image:
+        linear-gradient(rgba(255,255,255,.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.1) 1px, transparent 1px);
+
+      background-size: 72px 72px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      min-height: 720px;
+      padding: 105px 0 55px;
+
+      display: grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap: 85px;
+      align-items: end;
+    }
+
+    .hero-copy {
+      align-self: center;
+    }
+
+    .hero h1 {
+      max-width: 850px;
+    }
+
+    .hero-text {
+      margin-top: 32px;
+      max-width: 720px;
+      color: #c8cac7;
+      font-size: 1.08rem;
+    }
+
+    .hero-actions {
+      margin-top: 36px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .primary-button {
+      background: var(--ivory);
+      color: var(--black);
+    }
+
+    .primary-button:hover {
+      transform: translateY(-2px);
+      background: white;
+    }
+
+    .secondary-button {
+      border-color: rgba(255,255,255,.28);
+      color: white;
+    }
+
+    .secondary-button:hover {
+      border-color: var(--bronze);
+      color: #e8d8bd;
+    }
+
+    .hero-list {
+      border-top: 1px solid rgba(255,255,255,.16);
+    }
+
+    .hero-list a {
+      min-height: 62px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      border-bottom: 1px solid rgba(255,255,255,.16);
+
+      font-size: .82rem;
+      color: #d2d3cf;
+
+      transition: .2s ease;
+    }
+
+    .hero-list a::after {
+      content: "↗";
+      color: var(--bronze);
+    }
+
+    .hero-list a:hover {
+      padding-left: 7px;
+      color: white;
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 130px 0;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .48fr 1.52fr;
+      gap: 90px;
+    }
+
+    .intro-copy {
+      margin-top: 32px;
+      max-width: 810px;
+
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+
+      color: #555a55;
+    }
+
+    /* SERVICE SECTIONS */
+
+    .service {
+      padding: 120px 0;
+      border-top: 1px solid var(--line);
+      background: var(--cream);
+    }
+
+    .service.alt {
+      background: #f0ece4;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: .28fr .72fr;
+      gap: 80px;
+    }
+
+    .service-meta {
+      position: sticky;
+      top: 120px;
+      align-self: start;
+    }
+
+    .service-number {
+      color: var(--bronze);
+      font-size: .75rem;
+      letter-spacing: .18em;
+    }
+
+    .service-number::after {
+      content: "";
+      display: inline-block;
+      vertical-align: middle;
+      margin-left: 15px;
+
+      height: 1px;
+      width: 55px;
+
+      background: var(--bronze);
+    }
+
+    .service-label {
+      margin-top: 20px;
+      font-family: var(--serif);
+      font-size: 1.4rem;
+    }
+
+    .service-description {
+      max-width: 790px;
+      margin-top: 28px;
+      color: #555a55;
+      font-size: 1.02rem;
+    }
+
+    .cards {
+      margin-top: 65px;
+
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+
+      border-top: 1px solid var(--line);
+    }
+
+    .card {
+      padding: 30px 34px 32px 0;
+      min-height: 220px;
+
+      border-bottom: 1px solid var(--line);
+
+      transition: transform .2s ease;
+    }
+
+    .card:nth-child(odd) {
+      border-right: 1px solid var(--line);
+    }
+
+    .card:nth-child(even) {
+      padding-left: 34px;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+    }
+
+    .card-number {
+      color: var(--bronze);
+      font-size: .68rem;
+      letter-spacing: .16em;
+    }
+
+    .card h3 {
+      margin-top: 25px;
+
+      font-family: var(--sans);
+      font-weight: 600;
+      font-size: 1rem;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    .card p {
+      margin-top: 11px;
+      color: #626762;
+      font-size: .9rem;
+    }
+
+    .credential {
+      margin-top: 55px;
+      border: 1px solid rgba(167,139,93,.45);
+      padding: 33px 35px;
+
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 30px;
+
+      background: rgba(255,255,255,.38);
+    }
+
+    .credential-label {
+      color: var(--bronze);
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .credential-text {
+      font-family: var(--serif);
+      font-size: clamp(1.45rem, 2vw, 2rem);
+      line-height: 1.2;
+    }
+
+    .legal {
+      margin-top: 18px;
+      color: #747873;
+      font-size: .76rem;
+      max-width: 880px;
+    }
+
+    /* WHY */
+
+    .why {
+      padding: 125px 0;
+      background: var(--slate);
+      color: white;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: .48fr 1.52fr;
+      gap: 80px;
+    }
+
+    .why-copy {
+      margin-top: 30px;
+      max-width: 820px;
+      color: #c1c4c0;
+    }
+
+    .principles {
+      margin-top: 75px;
+
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+
+      border-top: 1px solid var(--dark-line);
+    }
+
+    .principle {
+      padding: 28px 24px;
+      min-height: 165px;
+
+      border-right: 1px solid var(--dark-line);
+    }
+
+    .principle:first-child {
+      padding-left: 0;
+    }
+
+    .principle:last-child {
+      border-right: none;
+    }
+
+    .principle strong {
+      display: block;
+      margin-bottom: 13px;
+      font-size: .9rem;
+    }
+
+    .principle span {
+      color: #adb0ac;
+      font-size: .87rem;
+    }
+
+    /* CONNECTED */
+
+    .connected {
+      padding: 125px 0;
+      background: var(--black);
+      color: white;
+    }
+
+    .connected-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 90px;
+      align-items: center;
+    }
+
+    .connected-copy p:last-child {
+      margin-top: 30px;
+      color: #bfc1bd;
+      max-width: 700px;
+    }
+
+    .flow {
+      border-top: 1px solid rgba(255,255,255,.18);
+    }
+
+    .flow-row {
+      min-height: 80px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      border-bottom: 1px solid rgba(255,255,255,.18);
+
+      font-family: var(--serif);
+      font-size: 2rem;
+    }
+
+    .flow-row span:last-child {
+      color: var(--bronze);
+      font-family: var(--sans);
+      font-size: 1rem;
+    }
+
+    /* CLIENTS */
+
+    .clients {
+      padding: 125px 0;
+      background: var(--ivory);
+    }
+
+    .clients h2 {
+      max-width: 850px;
+    }
+
+    .client-grid {
+      margin-top: 60px;
+
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+
+    .client {
+      min-height: 130px;
+      padding: 28px;
+
+      display: flex;
+      align-items: flex-end;
+
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+
+      font-family: var(--serif);
+      font-size: 1.4rem;
+    }
+
+    /* CTA */
+
+    .cta {
+      padding: 125px 0;
+      background: #191d1f;
+      color: white;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 80px;
+      align-items: end;
+    }
+
+    .cta p {
+      max-width: 720px;
+      margin-top: 25px;
+      color: #c1c3c0;
+    }
+
+    .cta-note {
+      margin-top: 22px;
+      color: #8f938f;
+      font-size: .76rem;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 70px 0 30px;
+      background: #0c0e0f;
+      color: #bbbdb9;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 60px;
+    }
+
+    .footer-title {
+      color: white;
+      margin-bottom: 20px;
+      font-size: .78rem;
+      font-weight: 600;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+      font-size: .83rem;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      margin-top: 65px;
+      padding-top: 25px;
+
+      border-top: 1px solid rgba(255,255,255,.1);
+
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+
+      color: #747774;
+      font-size: .72rem;
+    }
+
+    /* ANIMATIONS */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition:
+        opacity .7s ease,
+        transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 900px) {
+
+      .nav-links,
+      .nav-button {
+        display: none;
+      }
+
+      .menu-button {
+        display: block;
+      }
+
+      .hero-inner,
+      .intro-grid,
+      .service-grid,
+      .why-grid,
+      .connected-grid,
+      .cta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-inner {
+        min-height: auto;
+        padding: 90px 0 50px;
+      }
+
+      .hero-list {
+        margin-top: 40px;
+      }
+
+      .intro,
+      .service,
+      .why,
+      .connected,
+      .clients,
+      .cta {
+        padding: 90px 0;
+      }
+
+      .intro-grid,
+      .service-grid,
+      .why-grid,
+      .connected-grid {
+        gap: 45px;
+      }
+
+      .service-meta {
+        position: static;
+      }
+
+      .principles {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .client-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 620px) {
+
+      .container {
+        width: min(calc(100% - 28px), var(--max));
+      }
+
+      h1 {
+        font-size: clamp(3rem, 14vw, 4.3rem);
+      }
+
+      h2 {
+        font-size: clamp(2.4rem, 11vw, 3.5rem);
+      }
+
+      .brand-sub {
+        display: none;
+      }
+
+      .intro-copy,
+      .cards,
+      .principles,
+      .client-grid,
+      .credential {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 28px 0;
+        border-right: none !important;
+      }
+
+      .card:nth-child(even) {
+        padding-left: 0;
+      }
+
+      .principle {
+        padding: 25px 0;
+        border-right: none;
+        border-bottom: 1px solid var(--dark-line);
+      }
+
+      .credential {
+        gap: 15px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav>
+    <div class="container nav-inner">
+
+      <a href="#top" class="brand">
+        <span class="brand-main">ANVILL</span>
+        <span class="brand-sub">Advisory</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#growth">Capabilities</a>
+        <a href="#why">Why Anvill</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="#contact" class="nav-button">
+        Speak with Us
+      </a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        aria-label="Open navigation"
+      >
+        ☰
+      </button>
+
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#growth">Capabilities</a>
+      <a href="#why">Why Anvill</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-copy reveal">
+
+          <p class="eyebrow">
+            Anvill Advisory
+          </p>
+
+          <h1>
+            Advice for the decisions that shape what comes next.
+          </h1>
+
+          <p class="hero-text">
+            Anvill Advisory works with businesses, entrepreneurs,
+            professionals and families across four interconnected areas —
+            growth, business, wealth and people. We combine senior-level
+            experience with practical execution to help clients navigate
+            opportunities, complexity and change.
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="#contact" class="button primary-button">
+              Speak with an Advisor
+            </a>
+
+            <a href="#growth" class="button secondary-button">
+              Explore Our Capabilities
+            </a>
+
+          </div>
+        </div>
+
+        <div class="hero-list reveal">
+
+          <a href="#growth">
+            Growth Advisory
+          </a>
+
+          <a href="#business">
+            Business Advisory
+          </a>
+
+          <a href="#wealth">
+            Private Wealth Advisory
+          </a>
+
+          <a href="#people">
+            People & Talent Advisory
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTRO -->
+
+    <section class="intro" id="about">
+      <div class="container intro-grid">
+
+        <div class="reveal">
+          <p class="eyebrow">
+            The Anvill model
+          </p>
+        </div>
+
+        <div class="reveal">
+
+          <h2>
+            One advisory relationship.
+            Multiple dimensions of progress.
+          </h2>
+
+          <div class="intro-copy">
+
+            <p>
+              Important decisions rarely sit neatly within a single
+              discipline. Business growth can affect personal wealth.
+              Expansion creates regulatory and organisational requirements.
+              New opportunities require stronger teams.
+            </p>
+
+            <p>
+              Anvill brings together specialists across growth, business,
+              wealth and talent so clients can access relevant expertise
+              as their requirements evolve.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GROWTH -->
+
+    <section class="service" id="growth">
+      <div class="container service-grid">
+
+        <aside class="service-meta reveal">
+
+          <div class="service-number">
+            01
+          </div>
+
+          <div class="service-label">
+            Growth Advisory
+          </div>
+
+        </aside>
+
+        <div>
+
+          <div class="reveal">
+
+            <p class="eyebrow">
+              Commercial growth
+            </p>
+
+            <h2>
+              Build a more deliberate path to growth.
+            </h2>
+
+            <p class="service-description">
+              We help organisations strengthen how they attract, convert
+              and retain commercial opportunities. Our work combines
+              growth strategy, digital infrastructure, demand generation
+              and commercial execution.
+              <br><br>
+              Rather than treating marketing as a collection of campaigns,
+              we examine the complete growth system — positioning,
+              channels, technology, conversion and pipeline.
+            </p>
+
+          </div>
+
+          <div class="cards">
+
+            <article class="card reveal">
+              <span class="card-number">01.1</span>
+              <h3>Growth Strategy & Commercial Planning</h3>
+              <p>
+                Market positioning, customer segmentation, channel strategy,
+                go-to-market planning, growth priorities and commercial roadmaps.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">01.2</span>
+              <h3>Inbound Pipeline Development</h3>
+              <p>
+                Designing acquisition ecosystems that turn content,
+                search, digital channels and targeted campaigns into
+                qualified commercial opportunities.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">01.3</span>
+              <h3>Outbound Growth & Business Development</h3>
+              <p>
+                Structured prospecting programmes covering account selection,
+                market intelligence, outreach, messaging, sales enablement
+                and pipeline development.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">01.4</span>
+              <h3>Website & Conversion Optimisation</h3>
+              <p>
+                Improving websites as commercial assets through positioning,
+                user journeys, conversion architecture, landing pages,
+                analytics and performance optimisation.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">01.5</span>
+              <h3>Marketing & Growth Infrastructure</h3>
+              <p>
+                Reviewing CRM, automation, attribution, reporting,
+                workflows and digital tools required to create a scalable
+                growth engine.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">01.6</span>
+              <h3>Market Entry & Expansion Strategy</h3>
+              <p>
+                Supporting companies entering new sectors or geographies
+                with market assessment, positioning, channel development
+                and commercial planning.
+              </p>
+            </article>
+
+          </div>
+
+          <div class="credential reveal">
+
+            <div class="credential-label">
+              Experience
+            </div>
+
+            <div class="credential-text">
+              Our team brings experience leading and supporting growth
+              initiatives for venture-backed businesses, including
+              YC-backed companies, as well as international organisations
+              with operations spanning more than 150 countries.
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSINESS -->
+
+    <section class="service alt" id="business">
+      <div class="container service-grid">
+
+        <aside class="service-meta reveal">
+
+          <div class="service-number">
+            02
+          </div>
+
+          <div class="service-label">
+            Business Advisory
+          </div>
+
+        </aside>
+
+        <div>
+
+          <div class="reveal">
+
+            <p class="eyebrow">
+              UAE & corporate advisory
+            </p>
+
+            <h2>
+              Structure businesses for the opportunities ahead.
+            </h2>
+
+            <p class="service-description">
+              Anvill supports entrepreneurs, investors and established
+              businesses navigating the commercial, regulatory and
+              operational considerations of doing business in the UAE.
+              <br><br>
+              Our role extends beyond incorporation. We help clients
+              understand how their business should be structured,
+              operated and positioned as requirements become more complex.
+            </p>
+
+          </div>
+
+          <div class="cards">
+
+            <article class="card reveal">
+              <span class="card-number">02.1</span>
+              <h3>UAE Business Establishment</h3>
+              <p>
+                Advisory on mainland, free-zone and other UAE structures,
+                licensing considerations, ownership structures and
+                establishment requirements.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">02.2</span>
+              <h3>Corporate Structuring</h3>
+              <p>
+                Supporting entrepreneurs and businesses with entity
+                structures appropriate to their operations, ownership
+                requirements and expansion plans.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">02.3</span>
+              <h3>Tax Advisory & Coordination</h3>
+              <p>
+                Support across UAE corporate tax, VAT considerations,
+                registrations, compliance requirements and coordination
+                with specialist tax professionals where required.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">02.4</span>
+              <h3>Market Entry Advisory</h3>
+              <p>
+                Supporting overseas businesses evaluating or establishing
+                a UAE presence, including market-entry considerations,
+                operating models and local requirements.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">02.5</span>
+              <h3>Business Planning & Commercial Advisory</h3>
+              <p>
+                Financial and commercial planning, feasibility assessments,
+                operating-model reviews and strategic decision support.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">02.6</span>
+              <h3>Ongoing Corporate Advisory</h3>
+              <p>
+                Providing management teams with an experienced external
+                perspective on business decisions, expansion, commercial
+                priorities and organisational requirements.
+              </p>
+            </article>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WEALTH -->
+
+    <section class="service" id="wealth">
+      <div class="container service-grid">
+
+        <aside class="service-meta reveal">
+
+          <div class="service-number">
+            03
+          </div>
+
+          <div class="service-label">
+            Private Wealth Advisory
+          </div>
+
+        </aside>
+
+        <div>
+
+          <div class="reveal">
+
+            <p class="eyebrow">
+              Private clients
+            </p>
+
+            <h2>
+              A personal CFO for your financial life.
+            </h2>
+
+            <p class="service-description">
+              We work with professionals, entrepreneurs, executives and
+              NRI families who have accumulated financial complexity
+              alongside wealth.
+              <br><br>
+              Rather than beginning with a product, we begin with the
+              client's complete financial position — assets, liabilities,
+              investments, taxation, protection, future commitments and
+              family objectives.
+              <br><br>
+              The objective is to provide the clarity and discipline of
+              a personal Chief Financial Officer.
+            </p>
+
+          </div>
+
+          <div class="cards">
+
+            <article class="card reveal">
+              <span class="card-number">03.1</span>
+              <h3>Financial Planning</h3>
+              <p>
+                Creating an integrated view of income, assets, liabilities,
+                investments, future commitments and financial objectives.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.2</span>
+              <h3>NRI Wealth & Investment Strategy</h3>
+              <p>
+                Strategic support for internationally mobile and NRI
+                clients across geographic diversification, liquidity
+                and long-term capital allocation.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.3</span>
+              <h3>Tax & Compliance Coordination</h3>
+              <p>
+                Helping clients understand cross-border financial
+                considerations and coordinating with qualified tax
+                and legal specialists where required.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.4</span>
+              <h3>Portfolio & Investment Review</h3>
+              <p>
+                Independent review of existing investments, asset
+                allocation, concentration risks, costs, suitability
+                and long-term objectives.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.5</span>
+              <h3>Risk & Insurance Review</h3>
+              <p>
+                Evaluating life, health, income protection and other
+                financial risks to identify gaps, duplication or
+                unnecessary coverage.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.6</span>
+              <h3>Retirement Planning</h3>
+              <p>
+                Modelling long-term income requirements, asset accumulation,
+                withdrawal strategies and retirement scenarios.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.7</span>
+              <h3>Estate & Legacy Planning</h3>
+              <p>
+                Helping families organise wealth for intergenerational
+                transfer while coordinating with legal, tax and
+                estate-planning specialists.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">03.8</span>
+              <h3>Corporate Financial Wellness Programmes</h3>
+              <p>
+                Financial education and advisory programmes for
+                senior executives, employees and organisations.
+              </p>
+            </article>
+
+          </div>
+
+          <div class="credential reveal">
+
+            <div class="credential-label">
+              Experience
+            </div>
+
+            <div class="credential-text">
+              Our private wealth capability is supported by professionals
+              with more than 35 years of wealth-management experience
+              across international markets, including former senior
+              leadership responsible for NRI banking and wealth
+              relationships across HSBC UAE and Oman.
+            </div>
+
+          </div>
+
+          <p class="legal">
+            Where regulated financial, investment, tax, legal or insurance
+            activity requires specialist licensing, Anvill provides
+            strategic advisory, review and coordination and may work
+            alongside appropriately qualified or licensed professionals.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PEOPLE -->
+
+    <section class="service alt" id="people">
+      <div class="container service-grid">
+
+        <aside class="service-meta reveal">
+
+          <div class="service-number">
+            04
+          </div>
+
+          <div class="service-label">
+            People & Talent Advisory
+          </div>
+
+        </aside>
+
+        <div>
+
+          <div class="reveal">
+
+            <p class="eyebrow">
+              Recruitment & talent
+            </p>
+
+            <h2>
+              Build the team the business requires next.
+            </h2>
+
+            <p class="service-description">
+              Growth ultimately depends on people. Anvill helps
+              organisations identify and recruit professionals capable
+              of supporting the next stage of the business.
+              <br><br>
+              Our approach is consultative rather than transactional:
+              understand the business requirement first, define the role
+              properly, identify the relevant market and then approach
+              candidates selectively.
+            </p>
+
+          </div>
+
+          <div class="cards">
+
+            <article class="card reveal">
+              <span class="card-number">04.1</span>
+              <h3>Executive & Specialist Recruitment</h3>
+              <p>
+                Targeted search for leadership, management and
+                specialist positions.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">04.2</span>
+              <h3>Professional Recruitment</h3>
+              <p>
+                Recruitment support across commercial, finance,
+                operations, technology, professional services
+                and corporate functions.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">04.3</span>
+              <h3>Talent Mapping</h3>
+              <p>
+                Mapping relevant professionals and competitor talent
+                pools before an organisation begins a formal hiring process.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">04.4</span>
+              <h3>Role Design & Candidate Profiling</h3>
+              <p>
+                Helping management define responsibilities, experience
+                requirements, competencies and realistic candidate profiles.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">04.5</span>
+              <h3>Market & Compensation Intelligence</h3>
+              <p>
+                Providing practical insight into candidate availability,
+                salary expectations and market conditions.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <span class="card-number">04.6</span>
+              <h3>Recruitment Process Support</h3>
+              <p>
+                Assisting with candidate screening, interview coordination,
+                evaluation frameworks and offer-stage discussions.
+              </p>
+            </article>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY ANVILL -->
+
+    <section class="why" id="why">
+      <div class="container">
+
+        <div class="why-grid">
+
+          <div class="reveal">
+            <p class="eyebrow">
+              Why Anvill
+            </p>
+          </div>
+
+          <div class="reveal">
+
+            <h2>
+              Experience before infrastructure.
+            </h2>
+
+            <p class="why-copy">
+              Anvill may be a new name, but the experience behind it is not.
+              Our model is deliberately lean. Clients work with experienced
+              advisors who have built businesses, led growth functions,
+              managed international client relationships and advised
+              individuals across complex financial decisions.
+              <br><br>
+              Rather than building layers of account management,
+              we bring together senior practitioners around the problem
+              that needs to be solved.
+            </p>
+
+          </div>
+        </div>
+
+        <div class="principles">
+
+          <div class="principle reveal">
+            <strong>Senior-led</strong>
+            <span>
+              Experienced practitioners remain close to the work.
+            </span>
+          </div>
+
+          <div class="principle reveal">
+            <strong>Independent thinking</strong>
+            <span>
+              Recommendations begin with the client's situation,
+              not a predetermined product.
+            </span>
+          </div>
+
+          <div class="principle reveal">
+            <strong>Commercially practical</strong>
+            <span>
+              Advice must ultimately translate into action.
+            </span>
+          </div>
+
+          <div class="principle reveal">
+            <strong>Long-term relationships</strong>
+            <span>
+              Our ambition is to become a trusted advisor across
+              multiple stages of a client's growth.
+            </span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECTED CAPABILITIES -->
+
+    <section class="connected">
+      <div class="container connected-grid">
+
+        <div class="connected-copy reveal">
+
+          <p class="eyebrow">
+            Connected decisions
+          </p>
+
+          <h2>
+            Business decisions and personal decisions are often connected.
+          </h2>
+
+          <p>
+            A founder expanding into the UAE may require a corporate
+            structure, a market-entry strategy and new leadership hires.
+            Successful growth may subsequently create new personal
+            investment, protection and succession considerations.
+            Anvill is designed around these intersections.
+          </p>
+
+        </div>
+
+        <div class="flow reveal">
+
+          <div class="flow-row">
+            <span>Growth</span>
+            <span>↓</span>
+          </div>
+
+          <div class="flow-row">
+            <span>Business</span>
+            <span>↓</span>
+          </div>
+
+          <div class="flow-row">
+            <span>People</span>
+            <span>↓</span>
+          </div>
+
+          <div class="flow-row">
+            <span>Wealth</span>
+            <span>●</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+
+    <section class="clients">
+      <div class="container">
+
+        <div class="reveal">
+
+          <p class="eyebrow">
+            Who we advise
+          </p>
+
+          <h2>
+            Built for clients navigating growth, transition and complexity.
+          </h2>
+
+        </div>
+
+        <div class="client-grid">
+
+          <div class="client reveal">
+            Entrepreneurs & Founders
+          </div>
+
+          <div class="client reveal">
+            SMEs & Growth Companies
+          </div>
+
+          <div class="client reveal">
+            International Businesses Entering the UAE
+          </div>
+
+          <div class="client reveal">
+            Senior Executives & Professionals
+          </div>
+
+          <div class="client reveal">
+            NRI Families
+          </div>
+
+          <div class="client reveal">
+            Family-Owned Businesses
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta" id="contact">
+      <div class="container cta-grid">
+
+        <div class="reveal">
+
+          <p class="eyebrow">
+            Start a conversation
+          </p>
+
+          <h2>
+            The right advice should create clarity.
+          </h2>
+
+          <p>
+            Whether you are growing a company, entering the UAE,
+            strengthening your leadership team or organising your
+            personal financial affairs, start with a conversation.
+          </p>
+
+          <div class="cta-note">
+            Private and confidential initial conversations.
+          </div>
+
+        </div>
+
+        <div class="reveal">
+
+          <!-- CHANGE THIS EMAIL BEFORE LAUNCH -->
+
+          <a
+            href="mailto:hello@anvilladvisory.com"
+            class="button primary-button"
+          >
+            Speak with Anvill
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+
+          <div class="brand-main" style="color:white;">
+            ANVILL
+          </div>
+
+          <div
+            style="
+              margin-top:7px;
+              font-size:.65rem;
+              letter-spacing:.2em;
+              text-transform:uppercase;
+            "
+          >
+            Advisory
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="footer-title">
+            Capabilities
+          </div>
+
+          <div class="footer-links">
+
+            <a href="#growth">
+              Growth Advisory
+            </a>
+
+            <a href="#business">
+              Business Advisory
+            </a>
+
+            <a href="#wealth">
+              Private Wealth Advisory
+            </a>
+
+            <a href="#people">
+              People & Talent Advisory
+            </a>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="footer-title">
+            Contact
+          </div>
+
+          <div class="footer-links">
+
+            <span>
+              Dubai, UAE
+            </span>
+
+            <a href="mailto:hello@anvilladvisory.com">
+              hello@anvilladvisory.com
+            </a>
+
+            <!-- CHANGE THESE LINKS -->
+
+            <a href="#">
+              LinkedIn
+            </a>
+
+            <a href="#">
+              Privacy Policy
+            </a>
+
+            <a href="#">
+              Terms
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <span>
+          © <span id="year"></span> Anvill Advisory.
+          All rights reserved.
+        </span>
+
+        <span>
+          Anvill Advisory — Growth. Business. Wealth. People.
+        </span>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+
+    /* MOBILE MENU */
+
+    const menuButton =
+      document.getElementById("menuButton");
+
+    const mobileMenu =
+      document.getElementById("mobileMenu");
+
+    menuButton.addEventListener("click", () => {
+
+      const open =
+        mobileMenu.classList.toggle("open");
+
+      menuButton.textContent =
+        open ? "×" : "☰";
+
+    });
+
+    document
+      .querySelectorAll(".mobile-menu a")
+      .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+          mobileMenu.classList.remove("open");
+          menuButton.textContent = "☰";
+
+        });
+
+      });
+
+    /* COPYRIGHT YEAR */
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    /* SUBTLE REVEAL ANIMATIONS */
+
+    const observer =
+      new IntersectionObserver(
+
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("visible");
+
+              observer.unobserve(entry.target);
+
+            }
+
+          });
+
+        },
+
+        {
+          threshold: 0.1
+        }
+
+      );
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach(element => {
+
+        observer.observe(element);
+
+      });
+
+  </script>
+
+</body>
+</html>
